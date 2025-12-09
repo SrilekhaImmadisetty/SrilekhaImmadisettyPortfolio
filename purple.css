@@ -1,0 +1,16 @@
+:root {
+    --mainColor: #ffb6c1;        
+    --secondaryColor: #ff9ab3;  
+
+    --borderColor: #ff7ea8;      
+
+    --mainText: #ffffff;         
+    --secondaryText: #fff0f5;    
+
+    --themeDotBorder: #ffffff;   
+
+    --previewBg: rgba(255, 182, 193, 0.75); 
+    --previewShadow: #ff8fb7;    
+
+    --buttonColor: #ff4f88;      
+}
